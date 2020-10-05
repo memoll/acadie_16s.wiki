@@ -59,7 +59,9 @@ Drag the files from the local site to the new folder on the Remote site (this wi
 
 Load the folder and then continue to the next (last) step to review your submission or simply auto-finish it.
 
+
 Happy submission!
+
 Mona :)
 
  
