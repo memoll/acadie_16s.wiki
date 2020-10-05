@@ -1,6 +1,6 @@
 ## Sequence Read Archive (SRA) Submission
 
-The NCBI [Sequence Read Archive (SRA) ](https://www.ncbi.nlm.nih.gov/sra)is the largest publicly available repository of high throughput sequencing data. Here, I present my personal experience of uploading raw sequences on this repository. For more details, I encourage you to consult the [submission portal guide](https://www.ncbi.nlm.nih.gov/sra/docs/submitspfiles/), [quick start guide](https://www.ncbi.nlm.nih.gov/sra/docs/submit/), and [file upload](https://www.ncbi.nlm.nih.gov/sra/docs/submitfiles/) options. 
+The NCBI [Sequence Read Archive (SRA) ](https://www.ncbi.nlm.nih.gov/sra)is the largest publicly available repository of high throughput sequencing data. Here, I present my personal experience of uploading raw sequences on this repository. For more details, I encourage you to consult the [submission portal guide](https://www.ncbi.nlm.nih.gov/sra/docs/submitspfiles/), [quick start guide](https://www.ncbi.nlm.nih.gov/sra/docs/submit/), and [file upload](https://www.ncbi.nlm.nih.gov/sra/docs/submitfiles/) pages. 
 
 Before starting the submission, you can prepare your personal information, general information about the project and fundings, and the metadata and sample attribute tables. SRA autosaves everything you provide, so you may leave your submission at any step and come back later to complete it.
 
