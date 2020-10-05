@@ -45,8 +45,10 @@ There are different ways to upload raw read files. I chose the FTP upload using 
 First, connect to NCBI through FileZilla:
 
 Host: ftp-private.ncbi.nlm.nih.gov
-Username: _use provided username_
-Password: _use provided password_
+
+Username: (_use provided username_)
+
+Password: (_use provided password_)
 
 In the “Remote site” bar, add this manually: uploads/user@email.com_xxxxx (_use provided address_)
 
